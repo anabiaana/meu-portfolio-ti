@@ -1,0 +1,5 @@
+Olá! Este é meu primeiro projeto no GitHub.
+
+Estou estudando Ciências da Computação
+e aprendendo a desenvolver projetos
+para construir meu portfólio de TI.
